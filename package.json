@@ -54,6 +54,6 @@
     "node": ">=22"
   },
   "optionalDependencies": {
-    "faultwise": "github:faultwise/faultwise#v0.3.0"
+    "faultwise": "github:faultwise/faultwise#v0.3.1"
   }
 }
